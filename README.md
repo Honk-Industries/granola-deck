@@ -27,7 +27,7 @@ It is ready to host as a static `index.html` on any site.
 - Four sources (Radio, SXM, AUX, Mic) mapped to station names and routing controls.
 - Switch fabric values from AudioManager's `alsa.xml`: four sources route to `SpOutBase` / `BASE_playback` at 48 kHz, 2 ch, with the shipped buffer, prefill, priority, and soft-ramp numbers.
 - A 440 Hz 16-band spectrum and a 32-band pink-noise spectrum captured with GStreamer 1.10.2 inside an offline factory Linux guest.
-- A local Web Audio monitor for 440 Hz, pink-ish noise, a slow "Deck" drone, and quiet "Mic" room tone.
+- A local Web Audio monitor preview with distinct voices per source: 440 Hz calibration tone, filtered pink noise, a slow Deck drone, and quiet Mic room tone. It is browser-synthesized preview audio, not captured guest audio.
 
 ## What is real, what is play
 
